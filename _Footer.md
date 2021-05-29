@@ -1,1 +1,1 @@
-Team 2 HDX - Kubemart Sumedang
+HDX Team2 - Kubemart Sumedang
